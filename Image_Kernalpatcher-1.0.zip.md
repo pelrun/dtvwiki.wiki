@@ -1,0 +1,8 @@
+---
+title: Image:Kernalpatcher-1.0.zip
+permalink: wiki/Image:Kernalpatcher-1.0.zip/
+layout: wiki
+---
+
+Kernalpatcher 1.0 by tlr, see
+<http://www.kahlin.net/daniel/dtv/flash/kernalpatcher-1.0.zip>
